@@ -1,0 +1,8 @@
+export default function page1(){
+    return(
+        <div>
+            <h1>API Manager assistant 3</h1>
+            <p>This is the API Manager assistant 3.</p>
+        </div>
+    )
+}
